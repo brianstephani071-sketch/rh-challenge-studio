@@ -37,7 +37,10 @@ def state(c,t=''):
  return s
 def action(d):
  a=d.get('action'); c=str(d.get('code','')); t=d.get('token','')
- if a=='create': return create()
+ if a=='create':
+  key=os.environ.get('RH_HOST_KEY',''); supplied=d.get('hostKey','')
+  check(bool(key) and isinstance(supplied,str) and secrets.compare_digest(key,supplied),'Accès animateur privé.')
+  return create()
  r=room(c); tick(r)
  if a=='join':
   check(r['phase']=='lobby','La partie a déjà commencé.'); check(len(r['players'])<100,'Partie complète.'); name=str(d.get('name','')).strip(); av=d.get('avatar'); check(1<=len(name)<=28,'Pseudo : 1 à 28 caractères.'); check(av in [x['id'] for x in AV],'Choisissez un personnage.'); check(not any(p['name'].casefold()==name.casefold() for p in r['players'].values()),'Ce pseudo est déjà utilisé.'); t=secret(); r['players'][t]={'name':name,'avatar':av,'score':0,'correct':0,'answers':{}}; r['updated']=time.time(); return {'code':c,'token':t}
@@ -64,10 +67,12 @@ class Handler(BaseHTTPRequestHandler):
  def send(self,data,typ='application/json',status=200):
   if typ=='application/json': data=json.dumps(data,ensure_ascii=False).encode()
   self.send_response(status); self.send_header('Content-Type',typ); self.send_header('Cache-Control','no-store'); self.send_header('X-Content-Type-Options','nosniff'); self.send_header('Content-Length',str(len(data))); self.end_headers(); self.wfile.write(data)
+ def do_HEAD(self):
+  self.send_response(200 if urlparse(self.path).path in ('/','/jouer','/animateur','/health') else 404); self.end_headers()
  def do_GET(self):
   u=urlparse(self.path); args=parse_qs(u.query)
   try:
-   if u.path=='/': return self.send((ROOT/'index.html').read_bytes(),'text/html; charset=utf-8')
+   if u.path in ('/','/jouer','/animateur'): return self.send((ROOT/'index.html').read_bytes(),'text/html; charset=utf-8')
    if u.path=='/avatars': return self.send(AV)
    if u.path=='/health': return self.send({'ok':True})
    if u.path=='/state':
@@ -76,7 +81,7 @@ class Handler(BaseHTTPRequestHandler):
    if u.path=='/qr':
     c=args.get('code',[''])[0]; check(bool(re.fullmatch(r'\d{6}',c)),'Code invalide.')
     with lock: room(c)
-    base=os.environ.get('RENDER_EXTERNAL_URL') or os.environ.get('PUBLIC_URL') or 'http://'+self.headers.get('Host','localhost:8000'); img=qrcode.make(base.rstrip('/')+'/?join='+c,image_factory=qrcode.image.svg.SvgPathImage,box_size=10,border=4); b=io.BytesIO(); img.save(b); return self.send(b.getvalue(),'image/svg+xml')
+    base=os.environ.get('RENDER_EXTERNAL_URL') or os.environ.get('PUBLIC_URL') or 'http://'+self.headers.get('Host','localhost:8000'); img=qrcode.make(base.rstrip('/')+'/jouer?join='+c,image_factory=qrcode.image.svg.SvgPathImage,box_size=10,border=4); b=io.BytesIO(); img.save(b); return self.send(b.getvalue(),'image/svg+xml')
    return self.send({'error':'Introuvable'},status=404)
   except Problem as e: self.send({'error':str(e)},status=400)
  def do_POST(self):
