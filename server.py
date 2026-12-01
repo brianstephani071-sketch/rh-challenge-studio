@@ -90,4 +90,10 @@ class Handler(BaseHTTPRequestHandler):
    with lock: result=action(d)
    self.send(result)
   except (Problem,ValueError,TypeError) as e: self.send({'error':str(e)},status=400)
-if __name__=='__main__': ThreadingHTTPServer(('0.0.0.0',int(os.getenv('PORT','8000'))),Handler).serve_forever()
+class LiveServer(ThreadingHTTPServer):
+ request_queue_size=128
+ daemon_threads=True
+if __name__=='__main__':
+ from selftest import run
+ run(Handler,rooms,lock,Q,AV)
+ LiveServer(('0.0.0.0',int(os.getenv('PORT','8000'))),Handler).serve_forever()
