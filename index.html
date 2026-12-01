@@ -172,9 +172,9 @@ body{min-height:100svh}.wrap{max-width:1180px}.panel{margin-top:16px}.logo{backg
 .lobbyLive{padding:clamp(16px,2.4vw,30px);text-align:center}
 .lobbyLive h1{font-size:clamp(30px,4vw,54px);line-height:1.04;margin:10px 0 6px;letter-spacing:-.05em}
 .lobbyLive h1 span{display:inline}
-.lobbyLive .joinBanner{display:grid;grid-template-columns:minmax(170px,.8fr) minmax(0,1.3fr);gap:22px;align-items:center;margin:14px auto 16px;padding:18px;border:1px solid #ffffff36;border-radius:22px;background:#f9fbff;color:#152446;max-width:950px;box-shadow:0 12px 30px #0003}
+.lobbyLive .joinBanner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:22px;align-items:center;margin:14px auto 16px;padding:18px;border:1px solid #ffffff36;border-radius:22px;background:#f9fbff;color:#152446;max-width:1080px;box-shadow:0 12px 30px #0003}
 .lobbyLive .joinBanner .stageTitle{color:#40537f;font-size:12px}
-.lobbyLive .qr{width:min(190px,100%);height:auto;aspect-ratio:1;margin:7px auto 0;border-radius:10px;padding:0;display:block}
+.lobbyLive .qr{width:min(360px,100%,46vh);height:auto;aspect-ratio:1;margin:7px auto 0;border-radius:0;padding:0;display:block;background:#fff;image-rendering:pixelated}
 .lobbyLive .pin{font-size:clamp(42px,6.6vw,92px);letter-spacing:.065em;line-height:1.05;color:#101f47;margin:7px 0;font-variant-numeric:tabular-nums;white-space:nowrap}
 .lobbyLive .joinBanner p{color:#40537f;font-size:14px;line-height:1.3;margin:4px auto}
 .lobbyLive .joinBanner a{color:#183e99;font-weight:800;overflow-wrap:anywhere}
@@ -187,7 +187,7 @@ body{min-height:100svh}.wrap{max-width:1180px}.panel{margin-top:16px}.logo{backg
 .lobbyLive .waitingBar h3{margin:0;font-size:clamp(18px,2vw,25px)}
 .lobbyLive .players{max-height:30vh;overflow:auto;min-height:56px}
 .lobbyLive .primary{padding:13px 22px}
-@media(max-width:620px){.lobbyLive .joinBanner{grid-template-columns:1fr;gap:10px;padding:12px}.lobbyLive .qr{width:160px}.lobbyLive .pin{font-size:52px}.lobbyLive .waitingBar{justify-content:center}}
+@media(max-width:620px){.lobbyLive .joinBanner{grid-template-columns:1fr;gap:10px;padding:12px}.lobbyLive .qr{width:min(280px,100%,42vh)}.lobbyLive .pin{font-size:52px}.lobbyLive .waitingBar{justify-content:center}}
 </style></head><body><main class="wrap"><header class="topbar"><div class="brand"><div class="logo">RH</div><div class="brandText"><b>RH Challenge Studio</b><span>Édition live · Mastère MCM 2</span></div></div><div class="toolbar"><span id="conn" class="conn"></span><button class="tool" id="full">Plein écran</button><button class="tool" id="leave">Accueil</button></div></header><div id="app"></div><div class="notice" role="status" id="error"></div><footer class="foot">Gestion du personnel · Formation · Rémunération · GEPP · SIRH</footer></main><script>
 const $=s=>document.querySelector(s), app=$('#app'); const isHostPage=location.pathname==='/animateur'; const storageKey=isHostPage?'rhHostSession':'rhPlayerSession'; let hostKey=''; if(isHostPage){try{const fragment=location.hash.slice(1);if(fragment){sessionStorage.setItem('rhPrivateHostKey',fragment);history.replaceState(null,'',location.pathname+location.search)}hostKey=sessionStorage.getItem('rhPrivateHostKey')||''}catch(e){hostKey=location.hash.slice(1)}} let avatars=[], session=null, last=null, busy=false, pending=false, chosen='', poll=null, offset=0, signature='', joining=new URLSearchParams(location.search).get('join')||'';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
