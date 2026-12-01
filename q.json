@@ -1,0 +1,242 @@
+[
+  [
+    "Fondamentaux RH",
+    "Quelle définition résume le mieux la gestion du personnel dans une entreprise ?",
+    [
+      "Créer des campagnes pour motiver les salariés",
+      "Mesurer uniquement la satisfaction des collaborateurs",
+      "Garantir un suivi administratif fiable, conforme et utile au pilotage quotidien",
+      "Décider seul des augmentations pour chaque équipe"
+    ],
+    2,
+    "La gestion du personnel sécurise la relation employeur-salarié, fiabilise les données et soutient les décisions RH."
+  ],
+  [
+    "Rémunération",
+    "Dans un package global, quel élément n’est généralement pas considéré comme de la rémunération du travail ?",
+    [
+      "Le remboursement de frais professionnels engagés pour la mission",
+      "Une prime liée à des objectifs",
+      "Une part variable prévue par un dispositif interne",
+      "Un avantage en nature"
+    ],
+    0,
+    "Le remboursement de frais compense une dépense professionnelle ; il ne rémunère pas directement le travail fourni."
+  ],
+  [
+    "Paie",
+    "Avant une clôture de paie, quel contrôle réduit le plus fortement le risque d’erreurs répétées ?",
+    [
+      "Comparer les variables de paie avec les justificatifs et les validations managériales",
+      "Vérifier seulement les salaires des cadres",
+      "Attendre les retours des salariés après édition des bulletins",
+      "Corriger uniquement les écarts supérieurs à 50 €"
+    ],
+    0,
+    "Rapprocher les variables avec leurs sources et validations avant la clôture permet de prévenir les erreurs."
+  ],
+  [
+    "Congés",
+    "Deux salariés demandent la même semaine de congés sur une période de forte activité. Quelle réponse RH est la plus solide ?",
+    [
+      "Laisser les collègues voter pour choisir",
+      "Arbitrer avec des critères connus, la continuité d’activité et une explication transparente",
+      "Refuser les deux demandes pour éviter tout conflit",
+      "Accepter la première demande reçue, sans autre analyse"
+    ],
+    1,
+    "Il faut respecter les règles applicables et expliquer les critères d’arbitrage."
+  ],
+  [
+    "SIRH",
+    "Le principal intérêt d’un SIRH bien utilisé est de…",
+    [
+      "Centraliser les données, automatiser les flux et améliorer la traçabilité",
+      "Éviter la formation des équipes RH",
+      "Remplacer entièrement le jugement humain",
+      "Supprimer tous les échanges avec les managers"
+    ],
+    0,
+    "Un SIRH apporte de la fluidité, de la fiabilité et de la traçabilité sans supprimer l’analyse humaine."
+  ],
+  [
+    "GEPP / GPEC",
+    "La GEPP va plus loin qu’une simple gestion des effectifs parce qu’elle cherche surtout à…",
+    [
+      "Remplacer les recrutements par des logiciels",
+      "Uniformiser tous les métiers dans l’entreprise",
+      "Projeter les compétences futures nécessaires et préparer les écarts",
+      "Ajuster les salaires à la conjoncture"
+    ],
+    2,
+    "La GEPP relie les orientations stratégiques aux compétences nécessaires demain."
+  ],
+  [
+    "Pilotage RH",
+    "Quel calcul permet le mieux d’obtenir un taux d’absentéisme exploitable ?",
+    [
+      "Nombre de retards / nombre de jours ouvrés",
+      "Nombre d’absents / nombre de managers",
+      "Heures d’absence / heures théoriques travaillées × 100",
+      "Absences longues / effectif total × 1 000"
+    ],
+    2,
+    "Le taux d’absentéisme rapporte le volume d’absence au volume de travail théorique."
+  ],
+  [
+    "Formation",
+    "Quelle démarche traduit une vraie logique de développement des compétences ?",
+    [
+      "Limiter la formation aux obligations légales",
+      "Construire les actions à partir des écarts de compétences et mesurer les effets après formation",
+      "Choisir les formations les moins coûteuses puis communiquer dessus",
+      "Former en priorité les salariés les plus demandeurs, sans diagnostic"
+    ],
+    1,
+    "Une politique de formation part d’un besoin identifié, vise un objectif précis et évalue ses résultats."
+  ],
+  [
+    "Recrutement",
+    "Quel contenu rend un cahier des charges de recrutement réellement utile ?",
+    [
+      "Un intitulé de poste attractif et une date de début",
+      "Le salaire seulement, pour attirer vite",
+      "Le CV type idéal du candidat parfait",
+      "Une mission, les compétences attendues, le contexte, les critères d’évaluation et les contraintes du poste"
+    ],
+    3,
+    "Le cahier des charges cadre le besoin, le contexte, les compétences, les critères et les contraintes."
+  ],
+  [
+    "Données RH",
+    "Parmi ces informations, laquelle exige le niveau de précaution le plus élevé en matière d’accès et de confidentialité ?",
+    [
+      "Le prénom du manager direct",
+      "Le planning prévisionnel d’une équipe",
+      "La date d’entrée dans l’entreprise",
+      "Des données de santé ou d’arrêt de travail"
+    ],
+    3,
+    "Les données de santé exigent des accès strictement encadrés."
+  ],
+  [
+    "Digitalisation",
+    "Une entreprise déploie un outil de congés, mais une partie des validations continue par e-mail. Quel risque est le plus critique ?",
+    [
+      "L’outil devient plus esthétique mais moins moderne",
+      "La traçabilité et l’unicité de l’information se dégradent",
+      "Le service RH aura trop de tableaux Excel colorés",
+      "Les salariés poseront moins de congés"
+    ],
+    1,
+    "La coexistence de circuits fragilise la fiabilité des données et la preuve de validation."
+  ],
+  [
+    "Variable / performance",
+    "Une part variable pousse l’équipe commerciale à vendre vite, mais génère réclamations et annulations. Quel levier RH semble le plus pertinent ?",
+    [
+      "Retirer les objectifs à tous les commerciaux",
+      "Payer la prime encore plus vite",
+      "Ajouter des critères de qualité et de durabilité dans le calcul de la prime",
+      "Supprimer toute rémunération variable immédiatement"
+    ],
+    2,
+    "Revoir les indicateurs permet de rééquilibrer les comportements attendus."
+  ],
+  [
+    "GEPP stratégique",
+    "Un nouveau site doit ouvrir dans 6 mois. Quelle action GEPP est prioritaire ?",
+    [
+      "Attendre l’ouverture pour observer les besoins réels",
+      "Augmenter tous les salaires du site actuel",
+      "Confier le sujet uniquement au service communication",
+      "Cartographier les compétences nécessaires, mesurer les écarts, puis combiner mobilité, formation et recrutement"
+    ],
+    3,
+    "La GEPP anticipe les compétences cibles, les écarts et les actions nécessaires."
+  ],
+  [
+    "Non-discrimination",
+    "Quelle question d’entretien est la plus problématique au regard des principes de non-discrimination ?",
+    [
+      "Avez-vous prévu d’avoir des enfants prochainement ?",
+      "Quelles compétences voulez-vous développer dans les 2 prochaines années ?",
+      "Pouvez-vous me décrire une situation de gestion de conflit ?",
+      "Comment organisez-vous vos priorités ?"
+    ],
+    0,
+    "La vie familiale ne constitue pas un critère professionnel légitime pour évaluer une candidature."
+  ],
+  [
+    "Politique de rémunération",
+    "Quelle option combine le mieux équité interne et lisibilité pour les salariés ?",
+    [
+      "Garder les critères confidentiels pour éviter les comparaisons",
+      "Fixer des repères clairs, articuler fixe/variable/avantages et expliquer les règles",
+      "Négocier chaque salaire au cas par cas, sans grille ni critères visibles",
+      "Récompenser uniquement les anciens"
+    ],
+    1,
+    "Des règles explicites améliorent la compréhension et l’équité."
+  ],
+  [
+    "Diagnostic social",
+    "Une équipe présente un turn-over élevé alors que la rémunération est au-dessus du marché. Quel réflexe d’analyse est le plus pertinent ?",
+    [
+      "Conclure immédiatement que le salaire n’a aucun impact",
+      "Remplacer rapidement tous les départs sans diagnostic",
+      "Explorer aussi le management, la charge de travail, la reconnaissance, l’évolution et l’intégration",
+      "Réduire les salaires pour rééquilibrer les budgets"
+    ],
+    2,
+    "Un diagnostic sérieux croise plusieurs dimensions de l’expérience collaborateur."
+  ],
+  [
+    "Retour sur formation",
+    "Pour convaincre la direction d’investir dans un programme de formation, quelle preuve est la plus robuste ?",
+    [
+      "La qualité du buffet pendant la journée de formation",
+      "Le lien entre besoin initial, acquisition de compétences et impact sur la performance",
+      "Le nombre de personnes inscrites à la formation",
+      "Le taux de satisfaction à chaud seulement"
+    ],
+    1,
+    "Relier le besoin, l’apprentissage et les effets sur le travail permet de mieux évaluer la formation."
+  ],
+  [
+    "Onboarding",
+    "Des nouveaux entrants comprennent mal les règles de paie, de congés et de formation. Quelle séquence de communication est la plus solide ?",
+    [
+      "Une affiche dans la salle de pause uniquement",
+      "Un règlement à lire seul, sans accompagnement",
+      "Un seul e-mail d’accueil avec toutes les pièces jointes",
+      "Un parcours progressif : kit d’accueil, relais humains, ressources accessibles et vérification de compréhension"
+    ],
+    3,
+    "Une communication interne efficace combine formats, interlocuteurs et contrôle de compréhension."
+  ],
+  [
+    "Recrutement structuré",
+    "Quel dispositif aide le plus à réduire les biais pendant l’évaluation des candidats ?",
+    [
+      "Une grille d’entretien structurée avec critères et notation homogène",
+      "Un tri final au ressenti du manager",
+      "Le choix du candidat le plus semblable à l’équipe actuelle",
+      "Un échange entièrement libre, sans grille commune"
+    ],
+    0,
+    "Des critères communs améliorent la comparabilité des candidatures et limitent certains biais."
+  ],
+  [
+    "Cas final intégrateur",
+    "Pic d’activité, 3 départs annoncés, nouveau logiciel RH et intégration de plusieurs recrues : quel plan d’action paraît le plus solide ?",
+    [
+      "Lancer une campagne de communication interne sans revoir l’organisation",
+      "Traiter chaque sujet séparément, sans coordination, pour aller plus vite",
+      "Repousser le logiciel et suspendre l’intégration",
+      "Prioriser la continuité administrative, cartographier les risques, planifier remplacements/formation, sécuriser la communication et suivre les indicateurs"
+    ],
+    3,
+    "Une réponse coordonnée sécurise l’opérationnel, prépare les compétences et s’appuie sur des indicateurs de suivi."
+  ]
+]
