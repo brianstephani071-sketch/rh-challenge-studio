@@ -1,0 +1,50 @@
+[
+  {
+    "id": "gloubi",
+    "emoji": "🦖",
+    "name": "Gloubi le Glorieux",
+    "tag": "mangeur officiel de RTT"
+  },
+  {
+    "id": "paillette",
+    "emoji": "🦄",
+    "name": "Paillette Turbo",
+    "tag": "reine des réponses brillantes"
+  },
+  {
+    "id": "biscotte",
+    "emoji": "🐔",
+    "name": "Biscotte Suprême",
+    "tag": "oracle des congés perdus"
+  },
+  {
+    "id": "chaussette",
+    "emoji": "🧦",
+    "name": "Chaussette Cosmo",
+    "tag": "maître des bulletins intersidéraux"
+  },
+  {
+    "id": "kraken",
+    "emoji": "🐙",
+    "name": "Kraken Kiki",
+    "tag": "tentacule stratégique de la GEPP"
+  },
+  {
+    "id": "patate",
+    "emoji": "🥔",
+    "name": "Patate Galactique",
+    "tag": "survit à toutes les clôtures de paie"
+  },
+  {
+    "id": "biscornu",
+    "emoji": "🦊",
+    "name": "Biscornu Flash",
+    "tag": "renard des plans de recrutement"
+  },
+  {
+    "id": "yeti",
+    "emoji": "🦥",
+    "name": "Yéti Mallow",
+    "tag": "se déplace lentement mais pense très fort"
+  }
+]
